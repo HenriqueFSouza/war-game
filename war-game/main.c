@@ -52,7 +52,7 @@ int main(){
         printf("=============================\n");
         printf(" Listagem de territórios já cadastrados:  \n");
         // Lista todos os territórios cadastrados
-         for (int j = 0; j < i; j++){
+         for (int j = 0; j <= i; j++){
             printf("---------------------------\n");
             printf("TERRITÓRIO: %s\n", territorios[j].nome);
             printf("Cor: %s\n", territorios[j].cor);
